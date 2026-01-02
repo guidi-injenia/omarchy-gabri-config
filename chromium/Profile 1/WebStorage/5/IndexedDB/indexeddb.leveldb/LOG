@@ -1,0 +1,7 @@
+2026/01/02-12:34:56.553 f99 Reusing MANIFEST /home/gabri/.config/chromium/Profile 1/WebStorage/5/IndexedDB/indexeddb.leveldb/MANIFEST-000001
+2026/01/02-12:34:56.554 f99 Recovering log #3
+2026/01/02-12:34:56.554 f99 Reusing old log /home/gabri/.config/chromium/Profile 1/WebStorage/5/IndexedDB/indexeddb.leveldb/000003.log 
+2026/01/02-14:34:47.153 f9a Level-0 table #5: started
+2026/01/02-14:34:47.165 f9a Level-0 table #5: 59484 bytes OK
+2026/01/02-14:34:47.179 f9a Delete type=0 #3
+2026/01/02-14:34:47.179 f9a Manual compaction at level-0 from (begin) .. (end); will stop at (end)

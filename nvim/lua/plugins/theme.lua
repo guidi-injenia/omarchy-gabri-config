@@ -1,0 +1,1 @@
+/home/gabri/.config/omarchy/current/theme/neovim.lua

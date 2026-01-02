@@ -1,0 +1,6 @@
+2026/01/02-12:03:32.078 5 Reusing MANIFEST /home/gabri/.config/chromium/Default/Local Storage/leveldb/MANIFEST-000001
+2026/01/02-12:03:32.083 5 Recovering log #4
+2026/01/02-12:03:32.083 5 Reusing old log /home/gabri/.config/chromium/Default/Local Storage/leveldb/000004.log 
+2026/01/02-12:04:32.088 7 Level-0 table #8: started
+2026/01/02-12:04:32.095 7 Level-0 table #8: 38909 bytes OK
+2026/01/02-12:04:32.114 7 Delete type=0 #4
